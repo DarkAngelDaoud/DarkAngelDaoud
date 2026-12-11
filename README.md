@@ -42,7 +42,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 
 ## ⚙️ Ma façon de travailler
 
-| | |
+| Principe | En pratique |
 |---|---|
 | 📴 **Hors ligne d'abord** | Applications installables (PWA) qui fonctionnent même en mode avion. |
 | 🔐 **Sécurité** | Chiffrement AES-256, signature numérique des versions, analyse CodeQL et Dependabot sur chaque dépôt. |
