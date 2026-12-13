@@ -50,6 +50,17 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏆 BadgeQuest Offline</h3>
+      <p>Pour <b>planifier, chronométrer et suivre ses contributions GitHub</b> hors ligne (PWA) : quêtes, XP, niveaux et série de jours.</p>
+      <p>
+        <a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>▶ Ouvrir l'appli</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/DarkAngelDaoud/badgequest-offline">Voir le dépôt</a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## ⚙️ Ma façon de travailler
@@ -78,9 +89,14 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 للمقاولين الذاتيين في المغرب: فواتير PDF، المداخيل، التصريحات ومحاكي الضريبة، وكل ذلك مُشفَّر.<br>
 <a href="https://darkangeldaoud.github.io/Auto-Manag-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">اكتشف صفحة التعريف</a>
 
+
 **💪 ‏Coach-Mass KVES**<br>
 لاكتساب العضلات والوزن في المنزل دون قاعة رياضة: حصص موجّهة بالصوت، وجبات ومتابعة للتقدّم.<br>
 <a href="https://darkangeldaoud.github.io/Coach-Mass-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">اكتشف صفحة التعريف</a>
+
+**🏆 BadgeQuest Offline**<br>
+لتخطيط وتتبع مساهماتك على GitHub وتوقيتها دون إنترنت (PWA): مهام، نقاط خبرة، مستويات وسلسلة أيام.<br>
+<a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>◀ افتح التطبيق</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">عرض المستودع</a>
 
 ### ⚙️ طريقتي في العمل
 
